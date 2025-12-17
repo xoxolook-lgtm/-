@@ -1,0 +1,5 @@
+{
+  "name": "Smart Product Extractor",
+  "description": "A powerful React tool using Gemini AI to extract structured product data (Title, Price, Variants, Specs) from raw text or HTML.",
+  "requestFramePermissions": []
+}
